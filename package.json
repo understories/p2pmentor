@@ -35,7 +35,7 @@
     "graphql": "^16.12.0",
     "graphql-http": "^1.22.4",
     "idb-keyval": "^6.2.1",
-    "next": "^15.5.28",
+    "next": "^15.5.29",
     "react": "^19.2.3",
     "react-dom": "^19.2.3",
     "react-force-graph-2d": "^1.29.0",
@@ -56,12 +56,12 @@
     "@types/node": "^22.15.29",
     "@types/react": "^19.1.6",
     "@types/react-dom": "^19.1.0",
-    "@vitejs/plugin-react": "^4.3.4",
-    "@vitest/coverage-v8": "^2.1.9",
+    "@vitejs/plugin-react": "^5.2.0",
+    "@vitest/coverage-v8": "^4.1.12",
     "autoprefixer": "^10.4.22",
     "dotenv": "^17.2.3",
     "eslint": "^8.57.1",
-    "eslint-config-next": "^15.5.28",
+    "eslint-config-next": "^15.5.29",
     "husky": "^9.1.7",
     "jsdom": "^25.0.1",
     "lint-staged": "^15.2.11",
@@ -71,17 +71,19 @@
     "tailwindcss": "^3.4.14",
     "tsx": "^4.21.0",
     "typescript": "^5.7.2",
-    "vitest": "^2.1.9"
+    "vite": "^6.4.6",
+    "vitest": "^4.1.12"
   },
   "pnpm": {
     "overrides": {
       "@babel/core@^7": "^7.29.6",
-      "@walletconnect/jsonrpc-ws-connection>ws": "^7.5.11",
+      "@walletconnect/jsonrpc-ws-connection>ws": "^7.5.14",
       "ajv@^6": "^6.14.0",
       "baseline-browser-mapping@^2": "^2.11.0",
       "brace-expansion@^1": "^1.1.21",
       "brace-expansion@^2": "^2.1.7",
       "browserslist@^4": "^4.28.7",
+      "cross-spawn@^7": "^7.1.2",
       "defu@^6": "^6.1.5",
       "flatted@^3": "^3.4.2",
       "form-data@^4": "^4.0.6",
@@ -92,7 +94,7 @@
       "lodash@^4": "^4.18.0",
       "markdown-it@^14": "^14.3.3",
       "minimatch@^3": "^3.1.4",
-      "minimatch@^9": "^9.0.7",
+      "minimatch@^9": "^11.0.8",
       "nanoid@^3": "^3.3.18",
       "picomatch@^2": "^2.3.2",
       "picomatch@^4": "^4.0.4",
@@ -102,8 +104,10 @@
       "rollup@^4": "^4.59.0",
       "socket.io-parser@^4": "^4.2.7",
       "source-map-js@^1": "^1.2.2",
-      "ws@^8": "^8.21.0",
-      "yaml@^2": "^2.8.3"
+      "uuid@<11.1.1": "^11.1.1",
+      "ws@^8": "^8.23.0",
+      "yaml@^2": "^2.8.3",
+      "zod@^3": "^4.6.6"
     }
   }
 }
